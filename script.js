@@ -64,7 +64,7 @@
   }
 
   function card(p) {
-    var msg = 'Hello Mambo Tanzania Safaris, I am interested in the ' +
+    var msg = 'Hello Infinity Safaris, I am interested in the ' +
       p[2] + '. Please share the itinerary, confirmed price, availability and package inclusions.';
 
     var lis = p[6].map(function (h) {
